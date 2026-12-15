@@ -21,10 +21,10 @@ jobs:
           dotnet-version: 8.0.x
 
       - name: Восстановить зависимости
-        run: dotnet restore TodoApp/TodoApp.csproj
+        run: dotnet restore ToDoApp/ToDoApp/ToDoApp.csproj
 
       - name: Собрать проект
-        run: dotnet build TodoApp/TodoApp.csproj --no-restore
+        run: dotnet build ToDoApp/ToDoApp/ToDoApp.csproj --no-restore
 
       - name: Проверить тесты
         run: echo "Build passed"
