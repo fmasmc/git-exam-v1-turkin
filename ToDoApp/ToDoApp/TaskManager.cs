@@ -21,4 +21,9 @@ public sealed class TaskManager
     {
         
     }
+
+    public void MarkDone(int id)
+    {
+        throw new ArgumentException();
+    }
 }
